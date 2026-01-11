@@ -1,0 +1,114 @@
+body {
+  background: #121212;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 20px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+header button {
+  padding: 8px 16px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #1e88e5;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+header button:hover {
+  background: #1565c0;
+}
+
+.layout {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Игровое поле */
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 25px); /* уменьшили с 30px до 25px */
+  grid-template-rows: repeat(20, 25px);
+  gap: 1px;
+  background: #222;
+  border: 2px solid #444;
+}
+
+/* Клетка */
+.cell {
+  width: 25px;
+  height: 25px;
+  background: #111;
+  border-radius: 3px;
+  transition: background 0.1s;
+}
+
+.cell.filled {
+  background: #00e5ff;
+  box-shadow: 0 0 5px #00e5ff;
+}
+
+/* Контролы и текст */
+p, h3 {
+  margin: 10px 0;
+}
+
+/* Кнопки */
+button {
+  padding: 6px 14px;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 6px;
+  background: #1e88e5;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #1565c0;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Inputs */
+input {
+  padding: 6px 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #222;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: #1e88e5;
+}
